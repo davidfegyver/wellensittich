@@ -1,0 +1,2 @@
+# Lets the logged-in user open the phone. Copy to /etc/udev/rules.d/, run `udevadm control --reload`, replug.
+SUBSYSTEM=="usb", ATTR{idVendor}=="1782", TAG+="uaccess"
